@@ -1,0 +1,37 @@
+[gd_scene load_steps=5 format=3 uid="uid://c1ka2w8hb76dt"]
+
+[ext_resource type="Texture2D" uid="uid://dx2swsldfwhqf" path="res://Assets/Sprites/UI/ItemBox.png" id="1_ihwgx"]
+[ext_resource type="Script" uid="uid://bwy6hy55ptnta" path="res://Scenes/UI/ToolButton.cs" id="2_cgyft"]
+[ext_resource type="Texture2D" uid="uid://bfsgoe152uq2" path="res://Assets/Sprites/UI/CornSeed_Icon.png" id="2_dqawo"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_akgwn"]
+font_size = 36
+shadow_color = Color(0, 0, 0, 1)
+
+[node name="ToolButton" type="TextureButton"]
+custom_minimum_size = Vector2(100, 100)
+offset_right = 35.0
+offset_bottom = 35.0
+texture_normal = ExtResource("1_ihwgx")
+stretch_mode = 4
+script = ExtResource("2_cgyft")
+
+[node name="Icon" type="TextureRect" parent="."]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 17.0
+offset_right = 83.0
+offset_bottom = 84.0
+mouse_filter = 2
+texture = ExtResource("2_dqawo")
+
+[node name="QuantityText" type="Label" parent="."]
+layout_mode = 1
+offset_left = 52.0
+offset_top = 49.0
+offset_right = 93.0
+offset_bottom = 99.0
+text = "50"
+label_settings = SubResource("LabelSettings_akgwn")
+horizontal_alignment = 2
+vertical_alignment = 2

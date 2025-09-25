@@ -1,0 +1,16 @@
+[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://by5plep0v7jde"]
+
+[ext_resource type="Texture2D" uid="uid://elr44eaasbno" path="res://Assets/Sprites/Tiles/Tileset.png" id="1_fbsg1"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7ucku"]
+texture = ExtResource("1_fbsg1")
+separation = Vector2i(4, 4)
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[resource]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_7ucku")

@@ -1,0 +1,93 @@
+[gd_scene load_steps=11 format=3 uid="uid://bpj8obfj8bg64"]
+
+[ext_resource type="PackedScene" uid="uid://c1ka2w8hb76dt" path="res://Scenes/UI/ToolButton.tscn" id="1_s86y4"]
+[ext_resource type="Script" uid="uid://8y8q8iuxld0q" path="res://Scenes/UI/Ui.cs" id="1_w8wei"]
+[ext_resource type="LabelSettings" uid="uid://4ocsk558tj3j" path="res://Assets/Config/UI.tres" id="2_8wlyu"]
+[ext_resource type="Texture2D" uid="uid://c0qn4vn7vqfrm" path="res://Assets/Sprites/UI/Hoe_Icon.png" id="2_oqha6"]
+[ext_resource type="Texture2D" uid="uid://c11anpbks1kk" path="res://Assets/Sprites/UI/WaterBucket_Icon.png" id="3_7tgkj"]
+[ext_resource type="PackedScene" uid="uid://bbbkfh3ymkl0g" path="res://Scenes/UI/BuySeedButton.tscn" id="3_y85ht"]
+[ext_resource type="Texture2D" uid="uid://hw57brg2igpq" path="res://Assets/Sprites/UI/Scythe_Icon.png" id="4_jevvu"]
+[ext_resource type="Resource" uid="uid://cqqo4ia0lk676" path="res://Scenes/Data/Crop/tomato.tres" id="5_jevvu"]
+[ext_resource type="Texture2D" uid="uid://cvtnfvkkbrga" path="res://Assets/Sprites/UI/TomatoSeed_Icon.png" id="5_w8wei"]
+[ext_resource type="Resource" uid="uid://7c70vbv5mseq" path="res://Scenes/Data/Crop/corn.tres" id="7_w8wei"]
+
+[node name="UI" type="CanvasLayer"]
+script = ExtResource("1_w8wei")
+
+[node name="DayText" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "day 50"
+label_settings = ExtResource("2_8wlyu")
+
+[node name="MoneyText" type="Label" parent="."]
+offset_left = 3.0
+offset_top = 76.0
+offset_right = 131.0
+offset_bottom = 145.0
+text = "$ 300"
+label_settings = ExtResource("2_8wlyu")
+
+[node name="BuySeedButton" parent="." instance=ExtResource("3_y85ht")]
+
+[node name="BuySeedButton2" parent="." instance=ExtResource("3_y85ht")]
+offset_left = 2.0
+offset_top = 244.0
+offset_right = 240.0
+offset_bottom = 326.0
+_cropData = ExtResource("7_w8wei")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+offset_left = 341.0
+offset_top = 597.0
+offset_right = 921.0
+offset_bottom = 697.0
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Hoe" parent="HBoxContainer" instance=ExtResource("1_s86y4")]
+layout_mode = 2
+
+[node name="Icon" parent="HBoxContainer/Hoe" index="0"]
+texture = ExtResource("2_oqha6")
+
+[node name="WaterBucket" parent="HBoxContainer" instance=ExtResource("1_s86y4")]
+layout_mode = 2
+Tool = 1
+
+[node name="Icon" parent="HBoxContainer/WaterBucket" index="0"]
+texture = ExtResource("3_7tgkj")
+
+[node name="Scythe" parent="HBoxContainer" instance=ExtResource("1_s86y4")]
+layout_mode = 2
+Tool = 2
+
+[node name="Icon" parent="HBoxContainer/Scythe" index="0"]
+texture = ExtResource("4_jevvu")
+
+[node name="TomatoSeed" parent="HBoxContainer" instance=ExtResource("1_s86y4")]
+layout_mode = 2
+Tool = 3
+Seed = ExtResource("5_jevvu")
+
+[node name="Icon" parent="HBoxContainer/TomatoSeed" index="0"]
+texture = ExtResource("5_w8wei")
+
+[node name="CornSeed" parent="HBoxContainer" instance=ExtResource("1_s86y4")]
+layout_mode = 2
+Tool = 3
+Seed = ExtResource("7_w8wei")
+
+[node name="NextDayButton" type="Button" parent="."]
+offset_left = 1030.0
+offset_top = 32.0
+offset_right = 1250.0
+offset_bottom = 101.0
+theme_override_font_sizes/font_size = 28
+text = "Next Day"
+
+[editable path="HBoxContainer/Hoe"]
+[editable path="HBoxContainer/WaterBucket"]
+[editable path="HBoxContainer/Scythe"]
+[editable path="HBoxContainer/TomatoSeed"]
+[editable path="HBoxContainer/CornSeed"]

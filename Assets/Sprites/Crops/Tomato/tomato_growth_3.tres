@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://dlbjhkar42r2f"]
+
+[ext_resource type="Texture2D" uid="uid://cwjiuptrlli3j" path="res://Assets/Sprites/Crops/Crops.png" id="1_m4wap"]
+
+[resource]
+atlas = ExtResource("1_m4wap")
+region = Rect2(121, 4, 58, 56)

@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://b1ok3heya3juk"]
+
+[ext_resource type="PackedScene" uid="uid://dprb02p0m435m" path="res://Scenes/Main/Player.tscn" id="1_7fo3j"]
+[ext_resource type="PackedScene" uid="uid://tiq1yrg8ytl1" path="res://Scenes/Scene1/FarmController.tscn" id="1_ok3yg"]
+[ext_resource type="PackedScene" uid="uid://bpj8obfj8bg64" path="res://Scenes/UI/UI.tscn" id="3_ok3yg"]
+
+[node name="Scene1" type="Node2D"]
+
+[node name="FarmController" parent="." instance=ExtResource("1_ok3yg")]
+unique_name_in_owner = true
+
+[node name="Player" parent="." instance=ExtResource("1_7fo3j")]
+z_index = 10
+position = Vector2(585, 324)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0
+
+[node name="UI" parent="." instance=ExtResource("3_ok3yg")]

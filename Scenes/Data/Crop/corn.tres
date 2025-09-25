@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=7 format=3 uid="uid://7c70vbv5mseq"]
+
+[ext_resource type="Script" uid="uid://dfo3ecyeuavxo" path="res://Scenes/Data/Crop/CropData.cs" id="1_10jgo"]
+[ext_resource type="Texture2D" uid="uid://c5iedsyd4sbq8" path="res://Assets/Sprites/Crops/Corn/corn_growth_0.tres" id="1_r13uw"]
+[ext_resource type="Texture2D" uid="uid://c0d1qbmi2w8xh" path="res://Assets/Sprites/Crops/Corn/corn_growth_1.tres" id="2_57ibp"]
+[ext_resource type="Texture2D" uid="uid://cbt2mfd1naft8" path="res://Assets/Sprites/Crops/Corn/corn_growth_2.tres" id="3_1ltoa"]
+[ext_resource type="Texture2D" uid="uid://b5acet1j6p7yu" path="res://Assets/Sprites/Crops/Corn/corn_growth_3.tres" id="4_3ohu8"]
+[ext_resource type="Texture2D" uid="uid://yyu53i7hmv7h" path="res://Assets/Sprites/Crops/Corn/corn_growth_4.tres" id="5_eryuj"]
+
+[resource]
+script = ExtResource("1_10jgo")
+GrowthSprites = Array[Texture2D]([ExtResource("1_r13uw"), ExtResource("2_57ibp"), ExtResource("3_1ltoa"), ExtResource("4_3ohu8"), ExtResource("5_eryuj")])
+DaysToGrow = 10
+SeedPrice = 15
+SellPrice = 30

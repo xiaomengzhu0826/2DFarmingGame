@@ -1,0 +1,15 @@
+res://Scenes/Scene1/FarmController.tscn
+res://Scenes/Scene1/tile_set_1.tres
+res://Scenes/Scene1/FarmController.cs
+res://Scenes/Data/Crop/CropData.cs
+res://Scenes/UI/Ui.cs
+res://Scenes/Scene1/Crop.cs
+res://Scenes/UI/BuySeedButton.cs
+res://Scenes/Main/Player.cs
+res://Scenes/UI/ToolButton.cs
+res://Pixel2D16x16Settings.cs
+res://Scenes/Managers/GameManager.cs
+res://Scenes/Main/Tools.cs
+res://Scenes/UI/Menu.tscn
+res://Scenes/UI/Menu.cs
+res://Scenes/Scene1/Scene1.tscn

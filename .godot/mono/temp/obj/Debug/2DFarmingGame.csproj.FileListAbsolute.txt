@@ -1,0 +1,17 @@
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\bin\Debug\2DFarmingGame.deps.json
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\bin\Debug\2DFarmingGame.runtimeconfig.json
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\bin\Debug\2DFarmingGame.dll
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\bin\Debug\2DFarmingGame.pdb
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\bin\Debug\GodotSharp.dll
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\obj\Debug\2DFarmingGame.csproj.AssemblyReference.cache
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\obj\Debug\2DFarmingGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\obj\Debug\2DFarmingGame.AssemblyInfoInputs.cache
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\obj\Debug\2DFarmingGame.AssemblyInfo.cs
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\obj\Debug\2DFarmingGame.csproj.CoreCompileInputs.cache
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\obj\Debug\2DFarmin.B18191A8.Up2Date
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\obj\Debug\2DFarmingGame.dll
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\obj\Debug\refint\2DFarmingGame.dll
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\obj\Debug\2DFarmingGame.pdb
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\obj\Debug\2DFarmingGame.genruntimeconfig.cache
+D:\Godot\Templates\2DFarmingGame\.godot\mono\temp\obj\Debug\ref\2DFarmingGame.dll

@@ -1,0 +1,14 @@
+Button
+Label
+AudioStreamPlayer      - Matches the "sound" keyword.
+TextureRect
+NinePatchRect
+Node
+HBoxContainer
+TextureButton
+CanvasLayer
+Node2D
+Sprite2D
+TileMapLayer
+Camera2D
+AnimatedSprite2D
